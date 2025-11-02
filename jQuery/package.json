@@ -1,0 +1,18 @@
+{
+  "name": "qiankun-jquery-main",
+  "version": "1.0.0",
+  "description": "Qiankun主应用 - 基于jQuery的传统Web应用",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "qiankun",
+    "microfrontend",
+    "jquery"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {}
+}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>微前端测试页面</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        h1 {
+            color: #333;
+        }
+        .test-links {
+            margin: 20px 0;
+        }
+        .test-links a {
+            display: inline-block;
+            margin-right: 20px;
+            padding: 10px 20px;
+            background-color: #4CAF50;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+        }
+        .test-links a:hover {
+            background-color: #45a049;
+        }
+        .description {
+            background-color: #f9f9f9;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>微前端测试页面</h1>
+    
+    <div class="description">
+        <h2>测试说明</h2>
+        <p>本页面用于测试微前端应用的各项功能：</p>
+        <ul>
+            <li>jQuery主应用：http://localhost:3000</li>
+            <li>React子应用：http://localhost:3001</li>
+        </ul>
+    </div>
+    
+    <div class="test-links">
+        <h2>测试链接</h2>
+        <a href="http://localhost:3000" target="_blank">打开jQuery主应用</a>
+        <a href="http://localhost:3001" target="_blank">打开React子应用</a>
+        <a href="http://localhost:3001/page1" target="_blank">React子应用Page1</a>
+        <a href="http://localhost:3001/page2" target="_blank">React子应用Page2</a>
+    </div>
+    
+    <div class="description">
+        <h2>功能测试</h2>
+        <ol>
+            <li>在jQuery主应用中，点击"页面1"标签页，应该加载React子应用的Page1</li>
+            <li>在jQuery主应用中，点击"页面2"标签页，应该加载React子应用的Page2</li>
+            <li>在jQuery主应用中，可以向React子应用发送消息</li>
+            <li>在React子应用中，可以向jQuery主应用发送消息</li>
+            <li>在React子应用中，可以在Page1和Page2之间跳转</li>
+        </ol>
+    </div>
+</body>
+</html>

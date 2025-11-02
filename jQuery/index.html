@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qiankun 主应用 - jQuery</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+        header {
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-bottom: 1px solid #dee2e6;
+            margin-bottom: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .nav-tabs {
+            display: flex;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            border-bottom: 1px solid #dee2e6;
+        }
+        .nav-tabs li {
+            margin-right: 10px;
+        }
+        .nav-tabs a {
+            display: block;
+            padding: 10px 20px;
+            text-decoration: none;
+            color: #495057;
+            border: 1px solid transparent;
+            border-bottom: none;
+            cursor: pointer;
+        }
+        .nav-tabs a.active {
+            background-color: #fff;
+            border-color: #dee2e6;
+            border-bottom: 1px solid #fff;
+            margin-bottom: -1px;
+        }
+        .tab-content {
+            padding: 20px;
+            border: 1px solid #dee2e6;
+            border-top: none;
+        }
+        #micro-app-container {
+            height: 500px;
+            border: 1px solid #dee2e6;
+        }
+        .communication-panel {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #f8f9fa;
+            border: 1px solid #dee2e6;
+            border-radius: 4px;
+        }
+        .message-display {
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #e9ecef;
+            border-radius: 4px;
+            min-height: 50px;
+        }
+        button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-right: 10px;
+        }
+        button:hover {
+            background-color: #0069d9;
+        }
+        input {
+            padding: 8px;
+            border: 1px solid #ced4da;
+            border-radius: 4px;
+            margin-right: 10px;
+            width: 300px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Qiankun 微前端演示 - jQuery 主应用</h1>
+            <p>这是一个基于 jQuery 的传统 Web 应用，作为 Qiankun 微前端架构的主应用</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <ul class="nav-tabs">
+            <li><a href="#home" class="tab-link active" data-tab="home">主页</a></li>
+            <li><a href="page1.html" class="nav-link">页面1</a></li>
+            <li><a href="page2.html" class="nav-link">页面2</a></li>
+        </ul>
+
+        <div class="tab-content">
+            <div id="home" class="tab-pane">
+                <h2>欢迎来到 Qiankun 微前端演示</h2>
+                <p>这是主应用的主页，使用 jQuery 构建。</p>
+                <p>点击上方的 "页面1" 或 "页面2" 链接来访问 React 子应用的对应页面。</p>
+                <div id="main-content">
+                    <p>这里是主应用的内容区域</p>
+                    <p>页面1和页面2已分离为独立页面，请点击上方链接访问。</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 引入 jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <!-- 引入本地qiankun实现 -->
+    <script src="js/qiankun-local.js"></script>
+    <!-- 主应用脚本 -->
+    <script>
+        // 设置全局变量，供子应用使用
+        window.__POWERED_BY_QIANKUN__ = true;
+    </script>
+    <script src="js/main.js"></script>
+</body>
+</html>
